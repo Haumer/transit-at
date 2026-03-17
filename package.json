@@ -1,0 +1,36 @@
+{
+  "name": "transit-at",
+  "version": "0.1.0",
+  "description": "Austrian public transit delays from the command line. Real-time data for 20 cities via the ÖBB HAFAS API.",
+  "type": "module",
+  "bin": {
+    "transit": "./bin/transit.js"
+  },
+  "main": "./lib/index.js",
+  "files": ["bin", "lib", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "austria",
+    "transit",
+    "oebb",
+    "hafas",
+    "delays",
+    "public-transport",
+    "cli"
+  ],
+  "author": "Haumer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Haumer/transit-at"
+  },
+  "bugs": {
+    "url": "https://github.com/Haumer/transit-at/issues"
+  },
+  "homepage": "https://github.com/Haumer/transit-at"
+}
